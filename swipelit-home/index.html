@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SwipeLit ayuda a autores independientes a testear fragmentos con lectores afines antes de invertir tiempo y dinero en promocionar su obra.">
+  <title>SwipeLit | Prueba si tu capitulo engancha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#inicio" aria-label="SwipeLit inicio">
+      <span class="brand-mark">S</span>
+      <span>SwipeLit</span>
+    </a>
+    <nav class="nav-links" aria-label="Navegacion principal">
+      <a href="#autores">Autores</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#lectores">Lectores</a>
+      <a href="#espera">Unirme</a>
+    </nav>
+    <a class="nav-cta" href="#espera">Probar mi capitulo</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-image" src="assets/hero-swipelit.png" alt="Lectura digital con fragmentos literarios y senales de enganche">
+      <div class="hero-scrim"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Para autores independientes y emergentes</p>
+        <h1>Descubre si tu capitulo engancha antes de promocionarlo.</h1>
+        <p class="hero-copy">SwipeLit muestra fragmentos anonimos a lectores afines. Ellos reaccionan con swipes reales y tu recibes senales claras sobre ritmo, interes y ganas de seguir leyendo.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#espera">Entrar a la beta</a>
+          <a class="button button-ghost" href="#demo">Ver experiencia</a>
+        </div>
+        <dl class="hero-stats" aria-label="Beneficios principales">
+          <div>
+            <dt>3 min</dt>
+            <dd>por microlectura</dd>
+          </div>
+          <div>
+            <dt>0 hype</dt>
+            <dd>fragmentos anonimos</dd>
+          </div>
+          <div>
+            <dt>100%</dt>
+            <dd>lectores por gusto</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section intro-band" id="autores">
+      <div class="section-copy">
+        <p class="eyebrow">El problema</p>
+        <h2>Promocionar primero y aprender despues sale caro.</h2>
+      </div>
+      <div class="problem-grid">
+        <article>
+          <span class="mini-icon">!</span>
+          <h3>Visibilidad no es interes</h3>
+          <p>Un post viral puede traer clics, pero no siempre lectores que conectan con tu voz.</p>
+        </article>
+        <article>
+          <span class="mini-icon">?</span>
+          <h3>El feedback llega disperso</h3>
+          <p>Comentarios, likes y reseñas aparecen tarde y no explican donde se pierde el enganche.</p>
+        </article>
+        <article>
+          <span class="mini-icon">+</span>
+          <h3>Los rankings favorecen lo conocido</h3>
+          <p>Las obras nuevas compiten contra portadas, seguidores y algoritmos que ya vienen sesgados.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section" id="demo">
+      <div class="phone-stage" aria-label="Demo visual de SwipeLit">
+        <div class="phone-shell">
+          <div class="phone-top">
+            <span></span>
+            <strong>Fragmento anonimo</strong>
+            <span></span>
+          </div>
+          <article class="chapter-card" data-card>
+            <p class="chapter-label">Fantasia urbana · ritmo rapido</p>
+            <h3 data-card-title>La ciudad encendio sus faroles antes de que llegara la noche.</h3>
+            <p data-card-copy>Elena supo que algo iba mal cuando las sombras comenzaron a leer los nombres escritos en las puertas.</p>
+          </article>
+          <div class="swipe-controls">
+            <button class="round-button" type="button" data-swipe="skip" aria-label="No me engancha">×</button>
+            <button class="round-button is-hot" type="button" data-swipe="like" aria-label="Quiero seguir leyendo">✓</button>
+          </div>
+          <div class="signal-row">
+            <span>Enganche</span>
+            <strong data-score>82%</strong>
+          </div>
+        </div>
+      </div>
+      <div class="section-copy">
+        <p class="eyebrow">La solucion</p>
+        <h2>Reaccion real de lectura, no promesa externa.</h2>
+        <p>Tu primer capitulo se convierte en una microprueba. SwipeLit lo presenta sin portada, sin nombre de autor y sin ranking para medir lo que de verdad importa: si alguien quiere seguir leyendo.</p>
+        <ul class="feature-list">
+          <li>Matching con lectores segun genero, tono y habitos.</li>
+          <li>Fragmentos cortos para reducir abandono y sesgo.</li>
+          <li>Reporte con señales de enganche antes de invertir en promocion.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section process-section" id="como-funciona">
+      <div class="section-heading">
+        <p class="eyebrow">Como funciona</p>
+        <h2>De capitulo borrador a decisiones de lanzamiento.</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Sube tu fragmento</h3>
+          <p>Elige una escena o primer capitulo, define genero, tono y el tipo de lector que buscas.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Lectores afines reaccionan</h3>
+          <p>SwipeLit muestra el texto como prueba anonima y registra swipes, lectura completa e interes.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Recibe señales accionables</h3>
+          <p>Conoce donde engancha tu historia, donde cae el interes y que lector tiene mas afinidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section insight-section">
+      <div class="insight-copy">
+        <p class="eyebrow">Reporte para autores</p>
+        <h2>Menos intuicion, mas evidencia antes del lanzamiento.</h2>
+        <p>SwipeLit esta pensado para autores que publican por capitulos, escritores de nicho y creadores que quieren construir audiencia desde una señal temprana de lectura.</p>
+      </div>
+      <div class="dashboard">
+        <div class="dashboard-header">
+          <span>Test #024</span>
+          <strong>Lista para promocionar</strong>
+        </div>
+        <div class="metric-row">
+          <span>Lectura completa</span>
+          <meter min="0" max="100" value="76"></meter>
+          <strong>76%</strong>
+        </div>
+        <div class="metric-row">
+          <span>Swipe positivo</span>
+          <meter min="0" max="100" value="84"></meter>
+          <strong>84%</strong>
+        </div>
+        <div class="metric-row">
+          <span>Deseo de continuar</span>
+          <meter min="0" max="100" value="69"></meter>
+          <strong>69%</strong>
+        </div>
+        <div class="reader-tags" aria-label="Lectores con mejor respuesta">
+          <span>Romance oscuro</span>
+          <span>Fantasia lenta</span>
+          <span>Lectores nocturnos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section readers-section" id="lectores">
+      <div class="section-heading">
+        <p class="eyebrow">Tambien para lectores</p>
+        <h2>Historias nuevas encontradas por gusto, no por portada.</h2>
+        <p>Los lectores prueban fragmentos breves, guardan lo que les engancha y descubren obras independientes que probablemente quieran terminar.</p>
+      </div>
+      <div class="reader-grid">
+        <article>
+          <h3>Exploracion ligera</h3>
+          <p>Leer un fragmento corto se siente mas facil que comprometerse con otro libro en la pila.</p>
+        </article>
+        <article>
+          <h3>Descubrimiento justo</h3>
+          <p>Las historias compiten por voz, tension y ritmo, no por presupuesto de promocion.</p>
+        </article>
+        <article>
+          <h3>Matches literarios</h3>
+          <p>Cada reaccion mejora las recomendaciones y acerca lectores a autores de su nicho.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section waitlist-section" id="espera">
+      <div class="waitlist-copy">
+        <p class="eyebrow">Beta privada</p>
+        <h2>Testea tu capitulo con lectores afines.</h2>
+        <p>Estamos invitando a los primeros autores para pilotos manuales con reporte de enganche. Deja tus datos y te contactaremos para revisar si tu obra encaja con la beta.</p>
+      </div>
+      <form class="waitlist-form" data-form>
+        <label>
+          Nombre
+          <input type="text" name="name" placeholder="Tu nombre" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="tu@email.com" required>
+        </label>
+        <label>
+          Genero de tu obra
+          <select name="genre" required>
+            <option value="">Selecciona una opcion</option>
+            <option>Romance</option>
+            <option>Fantasia</option>
+            <option>Terror</option>
+            <option>Ciencia ficcion</option>
+            <option>Poesia</option>
+            <option>Otro genero</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Solicitar acceso</button>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#inicio" aria-label="SwipeLit inicio">
+      <span class="brand-mark">S</span>
+      <span>SwipeLit</span>
+    </a>
+    <p>Primeros tests para autores independientes. Hecho para lanzar historias con mejor señal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

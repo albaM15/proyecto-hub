@@ -1,0 +1,9 @@
+jtbd
+trabajos principales (job core)
+    aspectos:
+    -funcional: trabajos practicos y objetivos
+    -emocional: sentimientos y percepciones internas
+    -social-ser percibida por otros
+
+estructura de jos history
+when   i  want to   for -(cuando- quiero- para)
